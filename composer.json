@@ -3,7 +3,7 @@
     "description": "Kimai extension to configure a language, which will be used to format money, date and time values in invoices",
     "homepage": "https://www.kimai.org/store/invoice-format-fixation-bundle.html",
     "type": "kimai-plugin",
-    "version": "2.0.1",
+    "version": "2.1.0",
     "keywords": [
         "kimai",
         "kimai-plugin"
@@ -27,7 +27,7 @@
             "symfony/runtime": false
         },
         "platform": {
-            "php": "8.2"
+            "php": "8.3"
         },
         "preferred-install": {
             "*": "dist"
