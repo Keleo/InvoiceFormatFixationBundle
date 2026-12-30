@@ -5,6 +5,8 @@
 Compatibility: requires minimum Kimai 2.0
 
 - Drop PHP 8.2 support in CI
+- Added tests and run them in CI
+- Internal refactoring: PHPStan v2
 
 ## Version 2.0.1
 

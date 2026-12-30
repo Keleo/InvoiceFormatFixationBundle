@@ -3,9 +3,15 @@ includes:
     - %rootDir%/../phpstan-symfony/rules.neon
 
 parameters:
+    level: 7
     excludePaths:
         - vendor/(?)
     treatPhpDocTypesAsCertain: false
     inferPrivatePropertyTypeFromConstructor: true
-    checkMissingIterableValueType: false
-    checkGenericClassInNonGenericObjectType: false
+    ignoreErrors:
+        -
+            identifier: missingType.iterableValue
+            reportUnmatched: false
+        -
+            identifier: missingType.generics
+            reportUnmatched: false
