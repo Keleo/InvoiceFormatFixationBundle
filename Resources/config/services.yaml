@@ -6,4 +6,4 @@ services:
 
     KimaiPlugin\InvoiceFormatFixationBundle\:
         resource: '../../*'
-        exclude: '../../{Resources}'
+        exclude: '../../{Resources,tests,vendor}'
